@@ -190,3 +190,11 @@
   reviewed_prs: 1
   review_comments: 18
   commits: 1
+- createdAt: 2026-11-10T04:48:17Z
+  name: idea2app/MobX-AI
+  issues: 2
+  discussions: 0
+  pull_requests: 2
+  reviewed_prs: 1
+  review_comments: 23
+  commits: 1

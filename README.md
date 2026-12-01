@@ -42,6 +42,20 @@
 
 ### 2026
 
+<details><summary>2026-11</summary>
+
+#### 2026-11
+
+1. [idea2app/MobX-AI](https://github.com/idea2app/MobX-AI)
+    - issues: 2
+    - discussions: 0
+    - pull_requests: 2
+    - reviewed_prs: 1
+    - review_comments: 23
+    - commits: 1
+
+</details>
+
 <details><summary>2026-10</summary>
 
 #### 2026-10
