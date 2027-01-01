@@ -42,6 +42,44 @@
 
 ### 2026
 
+<details><summary>2026-12</summary>
+
+#### 2026-12
+
+1. [idea2app/ViNext-Bootstrap-ts](https://github.com/idea2app/ViNext-Bootstrap-ts)
+    - issues: 3
+    - discussions: 0
+    - pull_requests: 3
+    - reviewed_prs: 0
+    - review_comments: 0
+    - commits: 3
+
+2. [idea2app/MobX-Chinese-document](https://github.com/idea2app/MobX-Chinese-document)
+    - issues: 3
+    - discussions: 0
+    - pull_requests: 3
+    - reviewed_prs: 3
+    - review_comments: 63
+    - commits: 4
+
+3. [idea2app/AI-data-crawler](https://github.com/idea2app/AI-data-crawler)
+    - issues: 1
+    - discussions: 0
+    - pull_requests: 1
+    - reviewed_prs: 1
+    - review_comments: 66
+    - commits: 1
+
+4. [IdeaMall/Export-Web-site](https://github.com/IdeaMall/Export-Web-site)
+    - issues: 0
+    - discussions: 0
+    - pull_requests: 0
+    - reviewed_prs: 0
+    - review_comments: 0
+    - commits: 5
+
+</details>
+
 <details><summary>2026-11</summary>
 
 #### 2026-11
